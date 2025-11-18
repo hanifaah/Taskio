@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Taskio" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/dark_blue</item>
+    </style>
+
+    <style name="BottomNav.NoIndicator" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="materialThemeOverlay">@null</item>
+        <item name="itemBackground">@android:color/transparent</item>
+        <item name="itemRippleColor">@android:color/transparent</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
+        <item name="itemIconSize">20dp</item>
+        <item name="labelVisibilityMode">unlabeled</item>
+    </style>
+
+</resources>

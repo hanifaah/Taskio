@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_blue">#012A4A</color>
+    <color name="grey">#AAAAAA</color>
+    <color name="birudefault">#177EE5</color>
+    <color name="birutreng">#D1E5FA</color>
+    <color name="greenfolder">#D6EAC5</color>
+    <color name="yellowfolder">#FFFF94</color>
+    <color name="greyfolder">#EFEFEF</color>
+    <color name="pinkfolder">#FFD7E7</color>
+    <color name="orangefolder">#FFC490</color>
+    <color name="transparent">#00000000</color>
+    <color name="transparent_ripple">#00000000</color>
+    <color name="chip_stroke">#E0E0E0</color>
+    <color name="chip_background">#FFFFFF</color>
+    <color name="chip_text">#1A1A1A</color>
+    <color name="text_input_stroke">#2B2BE8</color>
+    <color name="text_input_hint">#BDBDBD</color>
+    <color name="birumuda">#A9D6E5</color>
+
+</resources>

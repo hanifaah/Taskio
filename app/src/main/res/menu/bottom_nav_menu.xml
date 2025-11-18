@@ -1,0 +1,28 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/dashboard_icoon"
+        android:title="Home"
+        tools:ignore="HardcodedText"/>
+
+    <item
+        android:id="@+id/nav_calendar"
+        android:icon="@drawable/calendar_icon"
+        android:title="Calendar"
+        tools:ignore="HardcodedText"/>
+
+    <item
+        android:id="@+id/nav_task"
+        android:icon="@drawable/taaaask"
+        android:title="Task"
+        tools:ignore="HardcodedText"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/profileee"
+        android:title="Profile"
+        tools:ignore="HardcodedText"/>
+
+</menu>

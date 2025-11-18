@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "57043799223",
+    "project_id": "taskio-hi",
+    "storage_bucket": "taskio-hi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:57043799223:android:567f8ad4931096777bd132",
+        "android_client_info": {
+          "package_name": "com.hanifah.taskio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7qfwNxXrnxKISKkUX65vfVrBG3lyXIJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

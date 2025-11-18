@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    tools:context=".AddTaskScreen">
+
+    <ImageView
+        android:id="@+id/btnbackadd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/baseline_arrow_back_ios_new_24"
+        android:contentDescription="Back"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginTop="20dp" />
+
+    <!-- Folder Preview & Color Options -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:gravity="center_vertical">
+
+        <!-- Folder Preview -->
+        <ImageView
+            android:id="@+id/folderPreview"
+            android:layout_width="180dp"
+            android:layout_height="160dp"
+            android:src="@drawable/folder_icon"
+            android:contentDescription="Folder Preview" />
+
+        <!-- Color Pickers -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="15dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <View
+                    android:id="@+id/colorBlue"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#A7D8FF"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/colorGreen"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="20dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#C5E7B4"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintLeft_toRightOf="@id/colorBlue"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/colorYellow"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="20dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#FFF7A5"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintLeft_toRightOf="@id/colorGreen"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <View
+                    android:id="@+id/colorGray"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="30dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#E0E0E0"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/colorBlue" />
+
+                <View
+                    android:id="@+id/colorPink"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="30dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#FFB7C5"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toRightOf="@id/colorGray"
+                    app:layout_constraintTop_toBottomOf="@id/colorGreen" />
+
+                <View
+                    android:id="@+id/colorOrange"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="28dp"
+                    android:background="@drawable/bg_circle_color"
+                    android:backgroundTint="#FFB77D"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:layout_constraintLeft_toRightOf="@id/colorPink"
+                    app:layout_constraintTop_toBottomOf="@id/colorYellow" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Title Input -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Title"
+        android:textColor="@color/black"
+        android:fontFamily="@font/poppins_bold"
+        android:layout_marginTop="16dp" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/inputtitleleyout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Add Title"
+        android:textColorHint="@color/grey"
+        app:boxStrokeColor="@color/dark_blue"
+        app:cursorColor="@color/dark_blue"
+        app:hintTextColor="@color/grey"
+        app:counterEnabled="true"
+        app:counterMaxLength="10">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/inputtile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/poppins_semi_bold"
+            android:textColor="@color/black"
+            android:textSize="12sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Notes -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notes"
+        android:fontFamily="@font/poppins_bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="16dp" />
+
+    <ScrollView
+        android:id="@+id/scrollNotes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/notesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="4dp"
+            android:background="@color/white">
+
+            <!-- EditText untuk input notes -->
+            <EditText
+                android:id="@+id/inputNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Write your notes..."
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:background="@android:color/transparent"
+                android:padding="8dp"
+                android:textSize="13sp"
+                android:textColor="@color/black"
+                android:fontFamily="@font/poppins_regular"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnAdd"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/outline_add_circle_24"
+                android:background="@drawable/bg_circle_button"
+                android:contentDescription="Add" />
+
+            <ImageButton
+                android:id="@+id/btnLabel"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_label"
+                android:background="@drawable/bg_circle_button"
+                android:contentDescription="Label"
+                android:layout_marginLeft="20dp"/>
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/btnSend"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_send"
+            android:background="@drawable/bg_circle_button"
+            android:contentDescription="Send"
+            android:layout_marginLeft="210dp" />
+    </LinearLayout>
+
+</LinearLayout>

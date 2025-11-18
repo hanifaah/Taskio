@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <androidx.cardview.widget.CardView
+        android:layout_width="500dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/maskot_marah"/>
+
+        <ImageView
+            android:id="@+id/imgMascot"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:src="@drawable/maskot"
+            android:layout_marginTop="40dp"
+            android:contentDescription="Mascot" />
+
+        <TextView
+            android:id="@+id/tvLoginTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Login"
+            android:fontFamily="@font/poppins_bold"
+            android:textStyle="bold"
+            android:textSize="35sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/tvLoginSubtext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Masukkan email dan password Anda"
+            android:fontFamily="@font/poppins_regular"
+            android:textSize="14sp"
+            android:textColor="#555555"
+            android:layout_marginTop="4dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/kolom_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Alamat Email"
+            app:boxStrokeColor="@color/dark_blue"
+            android:textColorHint="@color/grey"
+            app:hintTextColor="@color/grey"
+            app:cursorColor="@color/dark_blue"
+            android:layout_marginTop="35sp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_email"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:textSize="12sp"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/kolom_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Password"
+            app:boxStrokeColor="@color/dark_blue"
+            android:textColorHint="@color/grey"
+            app:cursorColor="@color/dark_blue"
+            android:layout_marginTop="20sp"
+            app:endIconMode="password_toggle">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/poppins_semi_bold"
+                android:textSize="12sp"
+                android:inputType="textPassword"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Forgot Password -->
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Forgot Password?"
+            android:textColor="#FF0000"
+            android:textSize="12sp"
+            android:layout_gravity="end"
+            android:layout_marginTop="30dp"
+            android:paddingEnd="4dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Log in"
+            android:textSize="15sp"
+            android:fontFamily="@font/poppins_medium"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#002244"
+            android:layout_marginTop="24dp"
+            app:cornerRadius="20dp"/>
+
+        <TextView
+            android:id="@+id/tvSignUp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Belum mempunyai akun? Sign Up "
+            android:textColor="#000000"
+            android:textSize="14sp">
+
+            <!-- Untuk gabung text dan link, nanti bisa pakai Spannable dari Kotlin -->
+        </TextView>
+
+    </LinearLayout>
+</ScrollView>
